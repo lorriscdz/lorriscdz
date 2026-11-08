@@ -2,7 +2,7 @@
 
 **AI Engineering • QA & Software Testing • Full-Stack Development**
 
-I build AI-powered applications, automation tools, and web apps, with a focus on making them safe, tested, and reliable. Computer Programming graduate (Honours) from Georgian College, based in Ontario, Canada.
+I build AI-powered applications, automation tools, and web apps, with a focus on making them safe, tested, and reliable. Computer Programming graduate (Honours) from Georgian College, based in Canada.
 
 🌐 [jonathanilori.com](https://jonathanilori.com) • 💼 [LinkedIn](https://www.linkedin.com/in/jonathanilori/) • 📧 ilorijonathan947@gmail.com
 
@@ -52,9 +52,4 @@ RAG, embeddings, and vector databases • LLM evaluation • React • AWS (work
 I care about writing useful tests, investigating bugs, and building AI features that behave reliably in the real world.
 
 ---
-
-## 🌐 Find Me
-
-[Portfolio](https://jonathanilori.com/) • [Email](mailto:ilorijonathan947@gmail.com)
-
 Open to opportunities and collaboration.
