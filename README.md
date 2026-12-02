@@ -1,30 +1,34 @@
 # 👨🏾‍💻 Jonathan Ilori
 
-**AI Engineering • QA & Software Testing • Full-Stack Development**
+**Future AI Engineer • Full-Stack Developer**
 
-I build AI-powered applications, automation tools, and web apps, with a focus on making them safe, tested, and reliable. Computer Programming graduate (Honours) from Georgian College, based in Canada.
+I build AI apps, web apps and automation tools that fix everyday problems. Computer Programming grad (Honours) from Georgian College, based in Canada, and working my way into AI engineering.
 
-🌐 [jonathanilori.com](https://jonathanilori.com) • 💼 [LinkedIn](https://www.linkedin.com/in/jonathanilori/) • 📧 ilorijonathan947@gmail.com
+🌐 [jonathanilori.com](https://jonathanilori.com) • ✍️ [Blog](https://jonathanilori.hashnode.dev) • 💼 [LinkedIn](https://www.linkedin.com/in/jonathanilori/) • 📧 ilorijonathan947@gmail.com
 
 ---
 
-## 🚀 Featured Projects
+## 🚀 Things I've Built
 
-**🛡️ DGuard: AI Compliance and Audit Logging Proxy** *(private repo, demo on request)*
-A company workspace that lets its members use AI, protects every prompt input and filters out any sensitive data before it gets sent to the AI provider. Includes an audit trail, an admin review queue, role-based access, and one-command Docker Compose deployment.
+**🛡️ Secretiaa** • [Live](https://secretiaa.com) *(in progress, private repo)*
+Teams want to use AI at work without leaking their private data. Secretiaa is an AI chat workspace that blocks secrets and masks personal data before any message reaches the AI. It keeps an audit trail and has an admin review queue too.
 `Python` `FastAPI` `PostgreSQL` `Claude API` `Docker`
 
-**📚 [Wordloom](https://github.com/lorris02/Wordloom): Vocabulary Learning App** • [Live](https://wordloom-wfoe.onrender.com)
-A live web app with AI feedback on learner sentences through the OpenAI API, with token caps, timeouts, and prompt-injection protection. Combines 5 external services and has 16 automated tests.
+**📚 [Wordloom](https://github.com/lorris02/Wordloom)** • [Live](https://wordloom-wfoe.onrender.com)
+Learning new words is easy, using them right is the hard part. Write a sentence with a new word and get instant AI feedback on how you used it.
 `JavaScript` `Node.js` `MySQL` `OpenAI API` `Render`
 
-**🎓 [Student Portal](https://github.com/lorris02/Student-Portal): Student Records Web App**
-A PHP/MySQL web app with 35 automated checks covering validation boundaries, security headers, and edge cases.
-`PHP` `MySQL` `Python` `Docker`
+**🎬 [Cinemax](https://github.com/lorris02/Cinemax)** • [Live](https://cinemax.jonathanilori.xyz)
+Find movies and see what people actually think before you spend two hours on one. Search, reviews and accounts.
+`C#` `ASP.NET Core MVC` `EF Core` `SQLite` `TMDB API`
 
-**🧪 Playwright End-to-End Test Suite**
-Cross-browser tests for a live web app across Chromium, Firefox, and WebKit.
-`Playwright` `JavaScript`
+**🍽️ [TriggerLog](https://github.com/lorris02/Triggerlog)** • [Live](https://triggerlog.onrender.com/)
+Track what you eat and how you feel, so you can spot what's causing your symptoms.
+`Node.js` `Express` `MongoDB` `Handlebars`
+
+**🎓 [Student Portal](https://github.com/lorris02/Student-Portal)**
+Keep student records in one place instead of scattered spreadsheets. Has 35 automated checks for validation, security headers and edge cases.
+`PHP` `MySQL` `Python` `Docker`
 
 ---
 
@@ -47,9 +51,9 @@ Telegram bots, scripts, web scrapers, and monitoring tools running on my own Lin
 
 ## 📈 What I'm Learning
 
-RAG, embeddings, and vector databases • LLM evaluation • React • AWS (working toward AWS Certified AI Practitioner)
+Pandas and NumPy • RAG, embeddings and vector databases • LLM evaluation • React • AWS (working toward AWS Certified AI Practitioner)
 
-I care about writing useful tests, investigating bugs, and building AI features that behave reliably in the real world.
+I also write about what I'm learning on my [blog](https://jonathanilori.hashnode.dev), feel free to check it out.
 
 ---
-Open to opportunities and collaboration.
+For opportunities and collabs, reach out at ilorijonathan947@gmail.com or on [LinkedIn](https://www.linkedin.com/in/jonathanilori/).
