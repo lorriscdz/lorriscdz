@@ -1,59 +1,37 @@
-# 👨🏾‍💻 Jonathan Ilori
+# Hi, I'm Jonathan
 
-**Future AI Engineer • Full-Stack Developer**
+I build apps, software and developer tools.
+Most of my projects are based on problems I found in other apps, in people's day to day, or problems I faced myself.
 
-I build AI apps, web apps and automation tools that fix everyday problems. Computer Programming grad (Honours) from Georgian College, based in Canada, and working my way into AI engineering.
+[jonathanilori.com](https://jonathanilori.com) · [Blog](https://jonathanilori.hashnode.dev) · [LinkedIn](https://www.linkedin.com/in/jonathanilori/) · ilorijonathan947@gmail.com
 
-🌐 [jonathanilori.com](https://jonathanilori.com) • ✍️ [Blog](https://jonathanilori.hashnode.dev) • 💼 [LinkedIn](https://www.linkedin.com/in/jonathanilori/) • 📧 ilorijonathan947@gmail.com
+**GitHub Analytics App** · [Try it](https://orrery.jonathanilori.com) <a href="https://github.com/lorris02/Orrery"><img src="assets/github-mark.svg#gh-light-mode-only" width="16" alt="GitHub Analytics App repo"><img src="assets/github-mark-white.svg#gh-dark-mode-only" width="16" alt="GitHub Analytics App repo"></a><br>
+GitHub deletes your traffic after 14 days and never tells you when someone follows or leaves. This app saves your views and clones every day, checks your followers and stars every hour, and emails you when something changes.<br>
+`Python` `FastAPI` `React` `PostgreSQL` `Celery` `Redis`
 
----
+**AI Job Search Agent** · work in progress <a href="https://github.com/lorris02/Job-Agent"><img src="assets/github-mark.svg#gh-light-mode-only" width="16" alt="AI Job Search Agent repo"><img src="assets/github-mark-white.svg#gh-dark-mode-only" width="16" alt="AI Job Search Agent repo"></a><br>
+Pulls job postings from a few sources, removes duplicates, filters out roles I can't apply for, then uses Claude to score each one against my resume. I test the scoring on 35 real postings.<br>
+`Python` `Claude API` `PostgreSQL` `SQLAlchemy` `Docker`
 
-## 🚀 Things I've Built
-
-**🛡️ Secretiaa** • [Live](https://secretiaa.com) *(in progress, private repo)*
-Teams want to use AI at work without leaking their private data. Secretiaa is an AI chat workspace that blocks secrets and masks personal data before any message reaches the AI. It keeps an audit trail and has an admin review queue too.
-`Python` `FastAPI` `PostgreSQL` `Claude API` `Docker`
-
-**📚 [Wordloom](https://github.com/lorris02/Wordloom)** • [Live](https://wordloom-wfoe.onrender.com)
-Learning new words is easy, using them right is the hard part. Write a sentence with a new word and get instant AI feedback on how you used it.
-`JavaScript` `Node.js` `MySQL` `OpenAI API` `Render`
-
-**🎬 [Cinemax](https://github.com/lorris02/Cinemax)** • [Live](https://cinemax.jonathanilori.xyz)
-Find movies and see what people actually think before you spend two hours on one. Search, reviews and accounts.
+**Movie Review App** <a href="https://github.com/lorris02/Cinemax"><img src="assets/github-mark.svg#gh-light-mode-only" width="16" alt="Movie Review App repo"><img src="assets/github-mark-white.svg#gh-dark-mode-only" width="16" alt="Movie Review App repo"></a><br>
+Look up a movie and see what people actually think before you press play. Browse 300 movies from TMDB, sign in with Google or GitHub and write your own reviews.<br>
 `C#` `ASP.NET Core MVC` `EF Core` `SQLite` `TMDB API`
 
-**🍽️ [TriggerLog](https://github.com/lorris02/Triggerlog)** • [Live](https://triggerlog.onrender.com/)
-Track what you eat and how you feel, so you can spot what's causing your symptoms.
-`Node.js` `Express` `MongoDB` `Handlebars`
+If one of my projects helps you, a star or a follow means a lot. I also work on different projects in private repos, until I feel they are safe and ready to release to the public.
 
-**🎓 [Student Portal](https://github.com/lorris02/Student-Portal)**
-Keep student records in one place instead of scattered spreadsheets. Has 35 automated checks for validation, security headers and edge cases.
-`PHP` `MySQL` `Python` `Docker`
+## Tech stack I use/have used to build apps/tools
 
----
+**AI** → Claude API • OpenAI API • MCP • LLM evals • Prompt engineering<br>
+**Languages** → Python • JavaScript • TypeScript • SQL • C# • PHP<br>
+**Backend** → FastAPI • Node.js • Express • ASP.NET Core • REST APIs<br>
+**Data** → PostgreSQL • MySQL • SQLite • pandas<br>
+**Tools** → Git • Docker • Linux • GitHub Actions • Render
 
-## 🛠️ What I Work With
+## Experience
 
-**AI & LLMs** → Claude API • OpenAI API • Prompt Engineering • Model Context Protocol (MCP) • AI Guardrails • Claude Code
-**Languages** → Python • JavaScript • TypeScript • SQL • C# • Java • PHP
-**Backend & Web** → FastAPI • Node.js • Express • ASP.NET Core MVC • REST APIs • WebSockets • HTML • CSS
-**Databases** → PostgreSQL • MySQL • SQLite • Entity Framework Core
-**Testing** → Playwright • Automated Testing • API Testing • Postman
-**Tools & Deployment** → Git • GitHub • Docker • Linux • VPS • PM2 • Render
+I have no professional experience, so I try to express myself through my projects and work, till I get some professional experience.
 
 ---
 
-## 🤖 Automation & Bots
-
-Telegram bots, scripts, web scrapers, and monitoring tools running on my own Linux VPS.
-
----
-
-## 📈 What I'm Learning
-
-Pandas and NumPy • RAG, embeddings and vector databases • LLM evaluation • React • AWS (working toward AWS Certified AI Practitioner)
-
-I also write about what I'm learning on my [blog](https://jonathanilori.hashnode.dev), feel free to check it out.
-
----
-For opportunities and collabs, reach out at ilorijonathan947@gmail.com or on [LinkedIn](https://www.linkedin.com/in/jonathanilori/).
+I'm open to entry level (AI engineer, software developer, data analyst) roles, freelance work, volunteer roles and collabs.<br>
+Reach me at ilorijonathan947@gmail.com or on [LinkedIn](https://www.linkedin.com/in/jonathanilori/).
