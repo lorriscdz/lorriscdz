@@ -5,15 +5,15 @@ Most of my projects are based on problems I found in other apps, in people's day
 
 [jonathanilori.com](https://jonathanilori.com) · [Blog](https://jonathanilori.hashnode.dev) · [LinkedIn](https://www.linkedin.com/in/jonathanilori/) · ilorijonathan947@gmail.com
 
-**GitHub Analytics App** · [Try it](https://orrery.jonathanilori.com) <a href="https://github.com/lorris02/Orrery"><img src="assets/github-mark.svg#gh-light-mode-only" width="16" alt="GitHub Analytics App repo"><img src="assets/github-mark-white.svg#gh-dark-mode-only" width="16" alt="GitHub Analytics App repo"></a><br>
+**GitHub Analytics App** · [Try it](https://orrery.jonathanilori.com) <a href="https://github.com/lorris02/Orrery"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/github-mark-white.svg"><img src="assets/github-mark.svg" width="16" alt="GitHub Analytics App repo"></picture></a><br>
 GitHub deletes your traffic after 14 days and never tells you when someone follows or leaves. This app saves your views and clones every day, checks your followers and stars every hour, and emails you when something changes.<br>
 `Python` `FastAPI` `React` `PostgreSQL` `Celery` `Redis`
 
-**AI Job Search Agent** · work in progress <a href="https://github.com/lorris02/Job-Agent"><img src="assets/github-mark.svg#gh-light-mode-only" width="16" alt="AI Job Search Agent repo"><img src="assets/github-mark-white.svg#gh-dark-mode-only" width="16" alt="AI Job Search Agent repo"></a><br>
+**AI Job Search Agent** · work in progress <a href="https://github.com/lorris02/Job-Agent"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/github-mark-white.svg"><img src="assets/github-mark.svg" width="16" alt="AI Job Search Agent repo"></picture></a><br>
 Pulls job postings from a few sources, removes duplicates, filters out roles I can't apply for, then uses Claude to score each one against my resume. I test the scoring on 35 real postings.<br>
 `Python` `Claude API` `PostgreSQL` `SQLAlchemy` `Docker`
 
-**Movie Review App** <a href="https://github.com/lorris02/Cinemax"><img src="assets/github-mark.svg#gh-light-mode-only" width="16" alt="Movie Review App repo"><img src="assets/github-mark-white.svg#gh-dark-mode-only" width="16" alt="Movie Review App repo"></a><br>
+**Movie Review App** <a href="https://github.com/lorris02/Cinemax"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/github-mark-white.svg"><img src="assets/github-mark.svg" width="16" alt="Movie Review App repo"></picture></a><br>
 Look up a movie and see what people actually think before you press play. Browse 300 movies from TMDB, sign in with Google or GitHub and write your own reviews.<br>
 `C#` `ASP.NET Core MVC` `EF Core` `SQLite` `TMDB API`
 
