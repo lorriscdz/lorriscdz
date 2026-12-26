@@ -3,17 +3,17 @@
 I build apps, software and developer tools.
 Most of my projects are based on problems I found in other apps, in people's day to day, or problems I faced myself.
 
-[jonathanilori.com](https://jonathanilori.com) · [Blog](https://jonathanilori.hashnode.dev) · [LinkedIn](https://www.linkedin.com/in/jonathanilori/) · ilorijonathan947@gmail.com
+[jonathanilori.com](https://jonathanilori.com) · [LinkedIn](https://www.linkedin.com/in/jonathanilori/) · ilorijonathan947@gmail.com
 
-**GitHub Analytics App** · [Try it](https://orrery.jonathanilori.com) <a href="https://github.com/lorris02/Orrery"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/github-mark-white.svg"><img src="assets/github-mark.svg" width="16" alt="GitHub Analytics App repo"></picture></a><br>
+**GitHub Analytics App** · <a href="https://github.com/lorris02/Orrery"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/github-mark-white.svg"><img src="assets/github-mark.svg" width="16" alt="GitHub Analytics App repo"></picture> View repo</a><br>
 GitHub deletes your traffic after 14 days and never tells you when someone follows or leaves. This app saves your views and clones every day, checks your followers and stars every hour, and emails you when something changes.<br>
 `Python` `FastAPI` `React` `PostgreSQL` `Celery` `Redis`
 
-**AI Job Search Agent** · work in progress <a href="https://github.com/lorris02/Job-Agent"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/github-mark-white.svg"><img src="assets/github-mark.svg" width="16" alt="AI Job Search Agent repo"></picture></a><br>
+**AI Job Search Agent** · work in progress · <a href="https://github.com/lorris02/Job-Agent"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/github-mark-white.svg"><img src="assets/github-mark.svg" width="16" alt="AI Job Search Agent repo"></picture> View repo</a><br>
 Pulls job postings from a few sources, removes duplicates, filters out roles I can't apply for, then uses Claude to score each one against my resume. I test the scoring on 35 real postings.<br>
 `Python` `Claude API` `PostgreSQL` `SQLAlchemy` `Docker`
 
-**Movie Review App** <a href="https://github.com/lorris02/Cinemax"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/github-mark-white.svg"><img src="assets/github-mark.svg" width="16" alt="Movie Review App repo"></picture></a><br>
+**Movie Review App** · <a href="https://github.com/lorris02/Cinemax"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/github-mark-white.svg"><img src="assets/github-mark.svg" width="16" alt="Movie Review App repo"></picture> View repo</a><br>
 Look up a movie and see what people actually think before you press play. Browse 300 movies from TMDB, sign in with Google or GitHub and write your own reviews.<br>
 `C#` `ASP.NET Core MVC` `EF Core` `SQLite` `TMDB API`
 
